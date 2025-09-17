@@ -1,0 +1,162 @@
+@charset "UTF-8"
+
+html {
+    font-size: 100%;
+}
+
+/** {
+  border: 0.5px solid black;
+}*/
+
+body {
+    background-color: #F4F9FF;
+}
+
+.container {
+    width: 470px;
+}
+
+
+/* ヘッダー */
+header {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-top: 43px;
+}
+
+header .site-title {
+    padding-bottom: 2px;
+}
+
+.site-title a {
+    color: black;
+    font-family: sans-serif;
+    font-size: 1.42rem;
+    font-weight: 520;
+    text-decoration: none;
+}
+
+/* メイン */
+
+main {
+    max-width: 1000px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.mainvisual {
+    max-width: 100%;
+
+}
+
+/* インデックス */
+
+.index {
+    background-color: white;
+    max-width: 1000px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.index section {
+    max-width: 100%;
+    height: auto;
+    padding-left: 200px;
+    padding-top: 28px;
+    padding-bottom: 11px;
+}
+
+.index-title {
+    font-size: 18px;
+    max-width: 470px;
+}
+
+section ol {
+    margin-top: 12px;
+    margin-left: 2px;
+    display: inline-block;
+}
+
+section ol li {
+    font-size: 14px;
+    list-style-position: inside;
+    margin-bottom: 20px;
+}
+
+/* detail */
+
+.detail {
+    width: 800px;
+    margin-left: 200px;
+    padding-bottom: 80px;
+    
+}
+
+.detail h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.detail section {
+    display: flex;
+
+}
+
+.picture {
+    height: 270px;
+    padding-right: 60px;
+}
+
+.lead h3 {
+    font-size: 18px;
+    display: inline-block;
+    padding-bottom: 20px;
+    width: 270px;
+    border-bottom: solid 1px rgb(227, 227, 227);
+}
+
+section .lead {
+    height: 240px;
+}
+
+.category {
+    font-size: 14px;
+    width: 270px;
+    height: auto;
+    margin-top: 14px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: solid 1px rgb(227, 227, 227);
+}
+
+.first-category,.second-category,.third-category {
+    display: flex;
+    justify-content: space-between;
+    width: 234px;
+}
+
+.summary {
+    font-size: 14px;
+    width: 268px;
+    padding-bottom: 16px;
+}
+
+.lead a {
+    color: rgb(55, 55, 55);
+    font-size: 14px;
+}
+
+.lead a:hover {
+    color: rgb(120, 120, 120)
+}
+
+
+/* フッター */
+
+footer {
+    width: 600px;
+    font-size: 10px;
+    padding-top: 36px;
+    padding-bottom: 16px;
+    margin: 0 auto;
+}
